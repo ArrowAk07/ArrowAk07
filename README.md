@@ -1,7 +1,7 @@
 <h1 align="left">Abhishek Kumar <sub>— @ArrowAk07</sub></h1>
 
 <p align="left">
-  <strong>Final-year developer building practical products across full-stack web, mobile, applied ML, and NLP.</strong>
+  <strong>Final-year developer building practical products across AI Engineeering, full-stack web, applied ML, and NLP.</strong>
 </p>
 
 <p align="left">
@@ -75,10 +75,6 @@
 - Make high-impact actions explicit, confirmable, and easy to trace.
 - Prefer measured behaviour over impressive-looking claims.
 - Treat privacy, accessibility, and failure states as product features.
-
-## Now
-
-I am refining AI Sahayak as a final-year project while continuing to deepen my work in end-to-end ML systems and reliable, user-facing software.
 
 ---
 
